@@ -27,8 +27,8 @@ public class AdminDao {
 			String name = rs.getString(1);
 			String email = rs.getString(2);
 			String message = rs.getString(3);
-			
-			RequestModel model = new RequestModel(name, email, message);
+			String status = rs.getString(4);
+			RequestModel model = new RequestModel(name, email, message,status);
 			
 			
 			

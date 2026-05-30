@@ -25,6 +25,7 @@
 			out.print(x.getName() + " ");
 			out.print(x.getMessage() + " ");
 			out.print(x.getEmail() + "<br>");
+			out.print(x.getStatus());
 		}
 	
 	%>>
