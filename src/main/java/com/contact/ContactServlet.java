@@ -27,7 +27,8 @@ public class ContactServlet extends HttpServlet {
 		String email = request.getParameter("email");
 		String message = request.getParameter("message");
 		
-		RequestModel model = new RequestModel(name, email, message);
+		RequestModel model = new RequestModel(name, email, message,"active");
+		System.out.println(model);
 		
 		try {
 			dao.saveRequest(model);

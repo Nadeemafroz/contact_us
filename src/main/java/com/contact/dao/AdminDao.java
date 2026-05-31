@@ -51,19 +51,37 @@ public class AdminDao {
 		String name = model.getName();
 		String email = model.getEmail();
 		String message = model.getMessage();
+		String status = model.getStatus();
 		
 		Connection con = DatabaseConnection.getConnection();
-		String query = "insert into contact values(?,?,?)";
+		String query = "insert into contact values(?,?,?,?)";
 		
 		PreparedStatement statement = con.prepareStatement(query);
 		statement.setString(1, name);
 		statement.setString(2, email);
 		statement.setString(3, message);
+		statement.setString(4, status);
 		
 		
 		
 		
 		statement.execute();
+	}
+	
+	
+	public void setStatus(String email) throws SQLException {
+		
+		Connection con = DatabaseConnection.getConnection();
+		
+		
+		String query = "update contact set status = 'archived' where email = ?";
+		PreparedStatement statement = con.prepareStatement(query);
+		
+		statement.setString(1, email);
+		
+		statement.execute();
+		
+		
 		
 		
 		

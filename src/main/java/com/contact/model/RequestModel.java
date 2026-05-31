@@ -34,6 +34,13 @@ public class RequestModel {
 		public void setMessage(String message) {
 			this.message = message;
 		}
+		public RequestModel(String name, String email, String message) {
+			super();
+			this.name = name;
+			this.email = email;
+			this.message = message;
+			this.status = "active";
+		}
 		public RequestModel(String name, String email, String message, String status) {
 			super();
 			this.name = name;
@@ -41,6 +48,7 @@ public class RequestModel {
 			this.message = message;
 			this.status = status;
 		}
+		
 		
 		
 		
